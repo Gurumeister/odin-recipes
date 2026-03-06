@@ -1,1 +1,1 @@
-# odin-recipes
+this website will have a main index page that will have links to a few recipes, this will futher advance my skills in HTML.
